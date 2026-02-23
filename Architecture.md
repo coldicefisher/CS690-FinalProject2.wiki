@@ -9,4 +9,4 @@ High-level overview. Monolithic.
 
 ## With Reports
 
-<img width="878" height="716" alt="architecture" src="https://github.com/user-attachments/assets/7f97e682-2d35-4b9c-988a-1446234a00fa" />
+<img width="878" height="716" alt="architecture_with_reports" src="https://github.com/user-attachments/assets/153470a9-7a05-482d-b7a1-178ca58ca473" />
