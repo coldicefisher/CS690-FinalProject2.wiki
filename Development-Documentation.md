@@ -1,6 +1,68 @@
 # Task Manager: Development Documentation
 
-## Release
+This document is about how to replicate the development environment for this project.
+
+# Setup
+
+## SDKs & Tools
+
+* Install .NET SDK Version 9 from [Microsoft's official page](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+* Install Git from the official [Git Page](https://git-scm.com/install/) or through packages in your Linux distribution
+
+## Clone the repository in your local
+
+Run the following command to clone it in your local:
+
+```bash
+git clone git@github.com:coldicefisher/CS690-FinalProject2.git
+```
+
+OR via https:
+
+```bash
+git clone https://github.com/coldicefisher/CS690-FinalProject2.git
+```
+
+## Running
+
+Go inside the cloned root directory:
+
+```bash
+# Change into the project directory 
+cd TaskManager
+
+dotnet run
+```
+
+# Development
+
+The repository is protected so you cannot directly commit to the main branch. Please follow the steps to contribute to the project:
+
+* Create a branch
+* Do your changes
+* Test locally and make sure they pass
+* Commit/push your branch
+* Create a pull request
+
+## Making a release
+
+Inside the solution (cloned root) directory:
+
+```bash
+dotnet publish
+```
+
+Zip the files using:
+
+```bash
+zip -r TaskManager.zip * 
+```
+
+This will create the zip file of the executables.
+
+Finally, create a new release in GitHub with the appropriate version number and notes.
+
+# Release
 
 Version: 1.0.0
 Author: Jamey Harris
@@ -10,18 +72,6 @@ Libraries:
 * Spectre.Console
 
 
-# Project Overview
-
-Task Manager is a console-based productivity tracking system that allows users to:
-
-* Start and complete timed tasks
-* Assign tasks to categories
-* View daily summaries
-* View weekly summaries (rolling 4-week aggregates)
-* Delete task entries
-
-This release focuses on core task tracking, reporting, and data persistence.
-
 # Technology Stack
 
 Runtime: .NET 9
@@ -29,4 +79,3 @@ Language: C#
 UI: Spectre.Console
 Data Storage: Local JSON
 Architecture: Layered
-
