@@ -9,7 +9,7 @@
 
 Running the application
 
-* Install the ditnet runtime at [Microsoft's official page](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+* Install the dotnet runtime at [Microsoft's official page](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 * Go inside the directory you have unzipped
 * Run the following command in the terminal:
 
