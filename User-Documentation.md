@@ -25,7 +25,7 @@ This release focuses on core time tracking and reporting functionality.
 From the project directory:
 
 ```bash
-dotnet run
+dotnet TaskManager.dll
 ```
 
 The main menu will appear.
