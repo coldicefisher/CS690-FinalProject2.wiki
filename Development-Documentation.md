@@ -36,6 +36,8 @@ dotnet run
 
 # Development
 
+## Contributing
+
 The repository is protected so you cannot directly commit to the main branch. Please follow the steps to contribute to the project:
 
 * Create a branch
@@ -50,6 +52,15 @@ Inside the solution (cloned root) directory:
 
 ```bash
 dotnet publish
+```
+Change into the release directory:
+
+```bash
+# IF you are in the TaskManager directory
+cd bin/Release/net9.0
+
+# IF you are not. cd into the cloned root directory and...
+cd TaskManager/bin/Release/net9.0
 ```
 
 Zip the files using:
